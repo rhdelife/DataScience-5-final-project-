@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# PyTorch
+*.pth
+*.pt
+
+# 데이터
+data/images/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# 체크포인트 및 샘플
+checkpoints/
+samples/
+generated/
+logs/
+visualizations/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그 및 결과
+*.log
+training_losses.png
+
